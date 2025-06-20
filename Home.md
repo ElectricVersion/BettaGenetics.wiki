@@ -17,7 +17,7 @@ Seven Pines has excellent knowledge on color genetics:
 Betta Territory is a fantastic resource for betta genes as a whole, and their tail type guide can be found here:
 [http://www.bettaterritory.nl/BT-AABtailtypegenetics.htm](http://www.bettaterritory.nl/BT-AABtailtypegenetics.htm)
 
-# An Important Disclaimer
+## An Important Disclaimer
 However, a disclaimer: Betta genetics are not scientifically studied on a massive scale. Unlike livestock, there is little to be gained from studying the genes of betta fish scientifically: there’s no commercial gene testing available for them for breeders to use, they don’t live very long, they’re not at the front of any major scientific breakthroughs, their study doesn’t really benefit us much. Different breeders sometimes have different theories on why something may work the way it does. Some genes in the mod may be configured as more complex (marble and koi) than these guides make them out to be, or simplified (tail genes). Some phenotypes that definitely have a genetic predisposition (such as the “rim iridescence” gene found in our mod) have not been studied or spoken on by breeders, at least not in the western world. Some genes (such as “blood red”) have been spoken on, but paywalled through possibly shady websites. The nitty gritty specifics of many genes are contested, argued, gatekept, and sometimes non-existent- but we’ve done our best to siphon it all out into an enjoyable mod that gives you the opportunity to produce nearly every realistic phenotype of betta you could think of, and as accurate as we could make it to the best of our ability.
 
 # Mod-Specific Resources
